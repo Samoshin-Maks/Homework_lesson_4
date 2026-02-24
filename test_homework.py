@@ -1,3 +1,4 @@
+import math
 
 
 def test_greeting():
@@ -38,12 +39,14 @@ def test_circle():
     """
     r = 23
     # TODO сосчитайте площадь
-    area = 0
+    area = r**2 * math.pi
+    #area = r * r * math.pi
+    #area = math.pow(r, 2) * math.pi
 
     assert area == 1661.9025137490005
 
     # TODO сосчитайте длину окружности
-    length = 0
+    length = 2 * math.pi * r
 
     assert length == 144.51326206513048
 
@@ -63,7 +66,8 @@ def test_unique_elements():
     """
     Удалите из списка все повторяющиеся элементы
     """
-    l = list(set([1, 2, 3, 4, 5, 5, 5, 6, 7, 8, 8, 9, 10, 10]))
+    l = [1, 2, 3, 4, 5, 5, 5, 6, 7, 8, 8, 9, 10, 10]
+    l = list(set(l))
     # TODO удалите повторяющиеся элементы
 
     assert isinstance(l, list)
